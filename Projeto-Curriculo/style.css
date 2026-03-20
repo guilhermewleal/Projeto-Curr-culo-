@@ -1,0 +1,28 @@
+body{
+    background-color: #75e7e7;
+    color: white;
+    text-align: center;
+    align-items: center;
+    font-size: 25px;
+    padding: 0 24px;
+}
+.cabecalho{
+    color: rgb(31, 48, 37);
+    font-size: 70px; 
+}
+
+.titulo-principal{
+    font-size: 50px;
+}
+
+.imagem{
+    width: 55%;
+    align-items: center;
+}
+
+.rodape{
+    font-size: 17px;
+    display: grid;
+    text-align: center;
+    background-color: #71aaaa;
+}
